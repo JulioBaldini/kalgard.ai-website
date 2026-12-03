@@ -45,7 +45,7 @@ export default function Header() {
               ))}
             </ul>
             <a
-              href="/#contact"
+              href="#contact"
               className="bg-marker px-5 py-2 font-sans text-sm font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
             >
               Contact
@@ -110,7 +110,7 @@ export default function Header() {
           </ul>
 
           <a
-            href="/#contact"
+            href="#contact"
             onClick={() => setOpen(false)}
             className="block bg-marker py-4 text-center font-sans text-base font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
           >

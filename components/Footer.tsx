@@ -32,7 +32,7 @@ export default function Footer() {
               {contacts.map(({ role, name, emails }) => (
                 <div key={role}>
                   <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
-                    {role} <span className="text-ink/50">· {name}</span>
+                    {role} <span className="text-ink/60">· {name}</span>
                   </p>
                   {emails.map((email) => (
                     <a
