@@ -90,7 +90,7 @@ export default function Technology() {
           ))}
         </div>
 
-        <aside className="mt-px flex flex-col gap-4 border border-loam bg-loam/30 p-8 md:flex-row md:items-baseline md:gap-10">
+        <aside className="mt-px flex flex-col gap-4 border border-loam p-8 md:flex-row md:items-baseline md:gap-10">
           <p className="shrink-0 font-sans text-xs font-medium uppercase tracking-[0.2em] text-marker">
             Next: the pack
           </p>
