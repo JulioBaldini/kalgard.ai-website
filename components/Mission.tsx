@@ -7,22 +7,20 @@ export default function Mission() {
         <SectionHeader title="Mission" meta="48.8566° N · 2.3522° E" tone="light" />
 
         <h3 className="mt-14 max-w-2xl font-display text-2xl font-medium uppercase leading-none text-bedrock md:text-h3">
-          When GNSS goes dark, flight must continue
+          A position is not a mission.
         </h3>
 
         <div className="mt-10 max-w-2xl space-y-5">
           <p className="font-sans text-lg font-light leading-relaxed text-bedrock/80">
-            Satellite positioning is the first thing to fail: jammed, spoofed, or
-            simply gone. Every drone that depends on it fails with it.
+            Jamming made navigation the weakest link of every drone. A backup
+            position helps one aircraft, for a while.
           </p>
           <p className="font-sans text-lg font-light leading-relaxed text-bedrock/80">
-            Kalgard builds vision-based onboard positioning that reads the terrain
-            beneath the aircraft and keeps a trusted position through the whole
-            flight. No GNSS, no datalink.
+            Over water, snow, at night or close to the ground, a single drone
+            eventually gets lost. A pack does not.
           </p>
-          <p className="font-sans text-lg font-light leading-relaxed text-bedrock/80">
-            A sovereign European system: engineered in France, free of foreign
-            compute dependencies, running on open maps the operator owns.
+          <p className="font-sans text-lg font-light leading-relaxed text-bedrock">
+            We build what makes the group arrive.
           </p>
         </div>
       </div>
