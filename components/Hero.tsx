@@ -1,9 +1,6 @@
 import Header from './Header'
 import HeroVideo from './HeroVideo'
 
-// Trust line under the call to action.
-const TRUST_MENTIONS = ['INRIA Startup Studio']
-
 export default function Hero() {
   return (
     <section id="home" className="relative h-screen overflow-hidden bg-bedrock">
@@ -29,19 +26,6 @@ export default function Hero() {
           >
             Request a demo
           </a>
-          <ul
-            aria-label="Credentials"
-            className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-2 font-sans text-xs font-medium uppercase tracking-[0.15em] text-ink/70"
-          >
-            {TRUST_MENTIONS.map((m, i) => (
-              <li key={m} className="flex items-center gap-3">
-                {i > 0 && (
-                  <span className="h-1 w-1 bg-marker" aria-hidden="true" />
-                )}
-                {m}
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>
