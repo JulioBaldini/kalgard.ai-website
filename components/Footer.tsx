@@ -3,8 +3,9 @@ import ContactForm from './ContactForm'
 import { CONTENT_OFFSET, ScaleHeading } from './Section'
 
 const contacts = [
+  { role: 'Business', name: 'Maxime', emails: ['maxime@kalgard.ai'] },
   { role: 'Engineering', name: 'Jules', emails: ['jules@kalgard.ai'] },
-  { role: 'Product & Operations', name: 'Massimo', emails: ['massimo@kalgard.ai'] },
+  { role: 'Operations', name: 'Massimo', emails: ['massimo@kalgard.ai'] },
 ]
 
 export default function Footer() {
