@@ -32,7 +32,7 @@ export const PRODUCTS: Product[] = [
     label: 'Terrain',
     name: 'Supermaps.',
     claim: 'Maps built for the algorithm, not the eye.',
-    body: 'AI-generated maps that tell the aircraft where visual positioning holds and where it will not. Fewer lost fixes, better routes.',
+    body: 'AI-generated maps that tell the aircraft where visual positioning holds and where it will not. Better fixes for a single aircraft, better routes for a swarm.',
     status: 'development',
   },
   {
@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
     label: 'Collective',
     name: 'Swarm.',
     claim: 'One sees, all arrive.',
-    body: 'Sensor fusion across every drone: when one holds its fix, the whole swarm knows where it is. Our navigation doctrines, proprietary models that read the Supermap below, decide how the swarm moves through night, water, snow and cloud.',
+    body: 'Sensor fusion across every drone: when one holds its fix, the whole swarm knows where it is. Our flight-behaviour models read the Supermaps to decide how the swarm moves through night, water, snow and cloud.',
     status: 'development',
     statusNote: 'first flight 2027',
   },

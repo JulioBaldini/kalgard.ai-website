@@ -5,8 +5,8 @@ export default function Mission() {
     <Section id="mission" label="Mission" tone="light">
       <Lead
         tone="light"
-        strong="We build the collective intelligence that keeps drone swarms on course without GNSS."
-        soft="Alone, every drone eventually loses its fix. Together, one always sees."
+        strong="We build the navigation intelligence that keeps aircraft on course without GNSS."
+        soft="Each layer compounds: a module, the maps it reads, the swarm it flies in."
       />
     </Section>
   )

@@ -24,7 +24,7 @@ export default function Open() {
         soft="We make the ones you field navigate together."
       />
       <p className={`mt-6 max-w-2xl font-sans text-lg font-light leading-relaxed ${t.muted}`}>
-        Kalgard builds no airframes, radios or swarm software. Our layer sits on top of the
+        Kalgard builds no airframes, radios or mission software. Our layer sits on top of the
         ones you already use.
       </p>
 

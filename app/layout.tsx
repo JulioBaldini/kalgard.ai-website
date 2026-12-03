@@ -3,9 +3,9 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const siteUrl = 'https://kalgard.ai'
-const siteTitle = 'Kalgard | Aerial autonomy for GNSS-denied flight'
+const siteTitle = 'Kalgard | Navigation intelligence for autonomous flight'
 const siteDescription =
-  'Kalgard delivers aerial autonomy: vision-based navigation that holds when GNSS goes dark, from one drone to the swarm.'
+  'Navigation intelligence for autonomous flight. One drone that holds its position, maps that make it hold longer, a swarm that makes it hold everywhere.'
 
 export const metadata: Metadata = {
   title: siteTitle,
