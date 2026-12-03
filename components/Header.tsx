@@ -7,7 +7,6 @@ import { Menu, X } from 'lucide-react'
 const NAV_LINKS: [string, string][] = [
   ['Mission', '/#mission'],
   ['Autonomy', '/#autonomy'],
-  ['Technology', '/#technology'],
   ['Results', '/#results'],
   ['Careers', '/#careers'],
 ]

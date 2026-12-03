@@ -1,4 +1,4 @@
-// Content of the Autonomy section: four degrees of one chain, each with its
+// Content of the Autonomy section: one chain, three products, each with its
 // state. Badge texts live in STATUS_LABELS only: change them here.
 
 export type Status = 'flying' | 'flightTest' | 'development'
@@ -16,16 +16,17 @@ export const STATUS_KIND: Record<Status, 'acquired' | 'upcoming'> = {
   development: 'upcoming',
 }
 
-export type Degree = {
-  number: string
-  title: string
+export type Product = {
+  id: 'merlinsight' | 'supermaps' | 'swarm'
+  name: string
   line: string
   status: Status
 }
 
-export const DEGREES: Degree[] = [
-  { number: '01', title: 'Locate', line: 'Know where you are, receiving nothing.', status: 'flying' },
-  { number: '02', title: 'Know the terrain', line: 'Know where things are, and what changed.', status: 'flightTest' },
-  { number: '03', title: 'Fly', line: 'Hold the path that reaches the objective.', status: 'development' },
-  { number: '04', title: 'Act together', line: 'One sees. All arrive.', status: 'development' },
+// One line each, outcome only: nothing on method, maps or what the drones
+// exchange.
+export const PRODUCTS: Product[] = [
+  { id: 'merlinsight', name: 'MerlinSight', line: 'Onboard module. Passive sensing. 266 g.', status: 'flying' },
+  { id: 'supermaps', name: 'Supermaps', line: 'Know the terrain, and what changed.', status: 'flightTest' },
+  { id: 'swarm', name: 'Swarm', line: 'One sees. All arrive. Flight in 2027.', status: 'development' },
 ]
