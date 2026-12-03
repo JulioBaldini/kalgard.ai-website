@@ -134,26 +134,17 @@ function Figure({ layout }: { layout: Layout }) {
   )
 }
 
+// Follows Autonomy directly, on the same background: no header of its own.
 export default function Module() {
   return (
-    <section id="module" className="bg-bedrock px-4 py-24 sm:px-6 lg:px-8 lg:py-36">
+    <section
+      id="module"
+      aria-label="MerlinSight module"
+      className="bg-bedrock px-4 pb-6 sm:px-6 lg:px-8"
+    >
       <div className="mx-auto max-w-5xl">
-        <div className="h-px w-full bg-ink/15" />
-        <div className="grid gap-6 pt-5 md:grid-cols-[1fr_2fr] md:gap-14">
-          <p className="flex items-center gap-4 font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
-            <span className="h-2 w-2 bg-marker" aria-hidden="true" />
-            Module
-          </p>
-          <h2 className="font-display text-4xl font-medium uppercase leading-none text-ink md:text-h1">
-            MerlinSight.{' '}
-            <span className="text-ink/45">Inside your aircraft.</span>
-          </h2>
-        </div>
-
-        <div className="mt-6">
-          <Figure layout={WIDE} />
-          <Figure layout={NARROW} />
-        </div>
+        <Figure layout={WIDE} />
+        <Figure layout={NARROW} />
       </div>
     </section>
   )
