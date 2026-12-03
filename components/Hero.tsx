@@ -1,13 +1,8 @@
 import Header from './Header'
 import HeroVideo from './HeroVideo'
 
-// Trust line under the call to action. The army mention's wording is still
-// being validated: set ARMY_MENTION to null to take it off the page.
-export const ARMY_MENTION: string | null = 'Selected by the French Army'
-
-const TRUST_MENTIONS = ['Flight-proven', ARMY_MENTION, 'INRIA Startup Studio'].filter(
-  (m): m is string => Boolean(m),
-)
+// Trust line under the call to action.
+const TRUST_MENTIONS = ['INRIA Startup Studio']
 
 export default function Hero() {
   return (
