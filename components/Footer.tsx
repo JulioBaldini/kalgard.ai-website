@@ -2,18 +2,17 @@ import Image from 'next/image'
 import ContactForm from './ContactForm'
 
 const contacts = [
-  { role: 'Business', emails: ['maxime@kalgard.ai'] },
-  { role: 'Engineering', emails: ['jules@kalgard.ai'] },
-  { role: 'Product', emails: ['massimo@kalgard.ai'] },
+  { role: 'Engineering', name: 'Jules', emails: ['jules@kalgard.ai'] },
+  { role: 'Product & Operations', name: 'Massimo', emails: ['massimo@kalgard.ai'] },
 ]
 
 export default function Footer() {
   return (
     <footer id="contact" className="border-t border-loam bg-bedrock px-4 py-20 sm:px-6 lg:px-8">
       <div className="mx-auto max-w-5xl">
-        <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
+        <h2 className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
           Contact
-        </p>
+        </h2>
         <div className="mt-3 h-px w-10 bg-clay/40" />
 
         <div className="mt-10 grid gap-14 lg:grid-cols-5">
@@ -30,10 +29,10 @@ export default function Footer() {
             </a>
 
             <div className="mt-12 grid gap-8">
-              {contacts.map(({ role, emails }) => (
+              {contacts.map(({ role, name, emails }) => (
                 <div key={role}>
                   <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
-                    {role}
+                    {role} <span className="text-ink/50">· {name}</span>
                   </p>
                   {emails.map((email) => (
                     <a
