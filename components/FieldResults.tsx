@@ -2,9 +2,7 @@ import Section, { BUTTON_PRIMARY, Lead } from './Section'
 import { ENVELOPE, FOOTAGE, type Clip, type Spec } from './fieldResults.data'
 
 // A showroom, not a flight log: raw footage and the performance envelope mixed
-// in one grid, with no flight, site or date attached to anything. Nothing here
-// shows a map or how the position is computed. The map of France with one pin
-// per site is parked in FieldResultsMap.tsx until there are more public sites.
+// in one grid, with no flight, site or date attached to anything.
 
 function Footage({ clip, className = '' }: { clip: Clip; className?: string }) {
   return (

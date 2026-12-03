@@ -137,3 +137,17 @@ export function getOpenings(): Opening[] {
     .filter((o) => o.published)
     .map(({ published, ...opening }) => opening)
 }
+
+// What the job board needs, and nothing more: the board is a client
+// component, so whatever it receives is shipped in the page.
+export type BoardOpening = Pick<Opening, 'id' | 'title' | 'team' | 'location' | 'contract'>
+
+export function getBoardOpenings(): BoardOpening[] {
+  return getOpenings().map(({ id, title, team, location, contract }) => ({
+    id,
+    title,
+    team,
+    location,
+    contract,
+  }))
+}

@@ -1,7 +1,7 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import type { Opening } from '@/lib/careers'
+import type { BoardOpening as Opening } from '@/lib/careers'
 
 // Job board: one row per opening, expandable in place. The filter bar only
 // renders when there is more than one opening — with a single role it would

@@ -11,7 +11,7 @@ import Image from 'next/image'
 type Part = { label: string; at: [number, number] }
 
 const PARTS: Record<'camera' | 'compute' | 'mass', Part> = {
-  camera: { label: 'Camera', at: [0.383, 0.785] },
+  camera: { label: 'Sensor', at: [0.383, 0.785] },
   compute: { label: 'Compute', at: [0.65, 0.68] },
   mass: { label: '266 g', at: [0.3, 0.25] },
 }

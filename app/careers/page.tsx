@@ -3,7 +3,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import SectionHeader from '@/components/SectionHeader'
 import CareersBoard from '@/components/CareersBoard'
-import { getOpenings } from '@/lib/careers'
+import { getBoardOpenings } from '@/lib/careers'
 
 export const metadata: Metadata = {
   title: 'Careers | Kalgard',
@@ -30,7 +30,7 @@ export default function CareersPage() {
             </span>
           </h1>
 
-          <CareersBoard openings={getOpenings()} />
+          <CareersBoard openings={getBoardOpenings()} />
 
           <p className="mt-14 max-w-xl font-sans text-base font-light leading-relaxed text-ink/70">
             Nothing that fits? We read every message. Tell us what you would
