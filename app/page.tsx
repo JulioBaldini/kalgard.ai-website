@@ -3,6 +3,7 @@ import Mission from '@/components/Mission'
 import Autonomy from '@/components/Autonomy'
 import Technology from '@/components/Technology'
 import FieldResults from '@/components/FieldResults'
+import InsideYourAircraft from '@/components/InsideYourAircraft'
 import Careers from '@/components/Careers'
 import Footer from '@/components/Footer'
 
@@ -14,6 +15,7 @@ export default function Home() {
       <Autonomy />
       <Technology />
       <FieldResults />
+      <InsideYourAircraft />
       <Careers />
       <Footer />
     </main>
