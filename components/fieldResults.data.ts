@@ -39,7 +39,7 @@ export const FOOTAGE: Clip[] = [
 ]
 
 export type Spec = {
-  id: 'accuracy' | 'speed' | 'height' | 'agility' | 'weather' | 'continuity'
+  id: 'accuracy' | 'height' | 'agility' | 'weather' | 'continuity'
   label: string
   value: string
   body: string
@@ -52,12 +52,6 @@ export const ENVELOPE: Spec[] = [
     label: 'Accuracy',
     value: 'Under 3 m',
     body: 'Median position error in cruise, computed live on board.',
-  },
-  {
-    id: 'speed',
-    label: 'Speed',
-    value: 'At speed',
-    body: 'Flown fast, over mountain relief.',
   },
   {
     id: 'height',
