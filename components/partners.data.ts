@@ -26,7 +26,10 @@ export const PARTNERS: Partner[] = [
   },
   { name: 'Thales' },
   { name: 'SBG Systems' },
-  { name: 'AMIAD' },
+  {
+    name: 'AMIAD',
+    logo: { src: '/logos/partners/amiad.png', width: 282, height: 240, mode: 'silhouette', emblem: true },
+  },
   {
     name: 'Inria',
     logo: { src: '/logos/partners/RF-Inria_Logo_RVB.jpg', width: 800, height: 286, mode: 'knockout' },
