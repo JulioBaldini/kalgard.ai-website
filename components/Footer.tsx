@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import ContactForm from './ContactForm'
+import { Marker } from './Section'
 
 const contacts = [
   { role: 'Engineering', name: 'Jules', emails: ['jules@kalgard.ai'] },
@@ -9,12 +10,10 @@ const contacts = [
 export default function Footer() {
   return (
     <footer id="contact" className="scroll-mt-16 bg-bedrock px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-      <div className="mx-auto max-w-5xl border-t border-ink/15 pt-6">
-        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
-          <h2 className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
-            Contact
-          </h2>
+      <div className="mx-auto max-w-5xl">
+        <Marker label="Contact" />
 
+        <div className="mt-8 grid gap-12 md:mt-10 lg:grid-cols-2">
           <div className="min-w-0">
             <a
               href="mailto:contact@kalgard.ai"
@@ -23,7 +22,7 @@ export default function Footer() {
               contact@kalgard.ai
             </a>
 
-            <div className="mt-8 grid gap-6 sm:grid-cols-2">
+            <div className="mt-8 grid gap-6">
               {contacts.map(({ role, name, emails }) => (
                 <div key={role}>
                   <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
@@ -42,9 +41,9 @@ export default function Footer() {
               ))}
             </div>
 
-            <div className="mt-12">
-              <ContactForm />
-            </div>
+          </div>
+          <div className="min-w-0">
+            <ContactForm />
           </div>
         </div>
 

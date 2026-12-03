@@ -12,7 +12,7 @@ export default function Company() {
   const news = NEWS.filter(isReady)
 
   return (
-    <Section id="company" label="Company">
+    <Section index="06" id="company" label="Company">
       <Lead strong="European. French at the core." />
       <p className={`mt-6 max-w-2xl font-sans text-lg font-light leading-relaxed ${t.muted}`}>
         Built and hosted in France, by engineers from across Europe. France first, then

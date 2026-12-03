@@ -55,7 +55,7 @@ export default function FieldResults() {
   const [forest, fog, mountain, roads] = FOOTAGE
 
   return (
-    <Section
+    <Section index="05"
       id="results"
       label="Field results"
       wide={
