@@ -1,5 +1,4 @@
 import Image from 'next/image'
-import Section from './Section'
 import { PARTNERS, type Partner } from './partners.data'
 
 // Partners under the hero: one fixed row of monochrome logos, no motion.
@@ -24,30 +23,31 @@ function Logo({ partner, hidden }: { partner: Partner; hidden?: boolean }) {
   )
 }
 
-// Fixed row from md up. On small screens the row would wrap, so it becomes
-// a marquee instead: the list is doubled and the track slides by half its
-// width, looping seamlessly. Under reduced motion it stops and wraps.
+// Partners marquee, on every screen size. One half of the track repeats the
+// list enough times to be wider than a large screen; the track holds two
+// such halves and slides by half its width, so the loop is seamless. Only
+// the first list is exposed to assistive technology. Under reduced motion
+// the track stops and a single list wraps.
+const MIN_PER_HALF = 12
+
 export default function Partners() {
   if (PARTNERS.length === 0) return null
 
-  return (
-    <Section label="Partners" className="py-10 lg:py-12">
-      <ul className="hidden items-center justify-between gap-x-12 md:flex">
-        {PARTNERS.map((p) => (
-          <li key={p.name} className="flex items-center">
-            <Logo partner={p} />
-          </li>
-        ))}
-      </ul>
+  const half = Array.from({ length: Math.ceil(MIN_PER_HALF / PARTNERS.length) }, () => PARTNERS).flat()
+  const track = [...half, ...half]
 
-      <div className="marquee-mask -mx-4 overflow-hidden sm:-mx-6 md:hidden">
+  return (
+    <section aria-label="Partners" className="overflow-hidden bg-bedrock py-10 lg:py-12">
+      <div className="marquee-mask overflow-hidden">
+        {/* the track carries its own background: it is a stacking context,
+            and the blended logo needs bedrock behind it */}
         <ul className="marquee-track flex w-max items-center bg-bedrock">
-          {[...PARTNERS, ...PARTNERS].map((p, i) => {
+          {track.map((p, i) => {
             const copy = i >= PARTNERS.length
             return (
               <li
                 key={`${p.name}-${i}`}
-                className="flex shrink-0 items-center pr-12"
+                className="flex shrink-0 items-center pr-12 md:pr-20"
                 aria-hidden={copy || undefined}
               >
                 <Logo partner={p} hidden={copy} />
@@ -56,6 +56,6 @@ export default function Partners() {
           })}
         </ul>
       </div>
-    </Section>
+    </section>
   )
 }

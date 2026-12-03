@@ -281,7 +281,7 @@ html[data-anim='on'] [data-hero-entrance] {
   }
 }
 
-/* Partners marquee (small screens): the track holds two identical halves,
+/* Partners marquee: the track holds two identical halves,
    so sliding it by half its width loops seamlessly. Edges fade out. */
 @keyframes marquee {
   to {
@@ -290,7 +290,7 @@ html[data-anim='on'] [data-hero-entrance] {
 }
 
 .marquee-track {
-  animation: marquee 22s linear infinite;
+  animation: marquee 50s linear infinite;
 }
 
 .marquee-mask {
@@ -303,6 +303,7 @@ html[data-anim='on'] [data-hero-entrance] {
     animation: none;
     width: auto;
     flex-wrap: wrap;
+    justify-content: center;
     row-gap: 2rem;
     padding-inline: 1rem;
   }
