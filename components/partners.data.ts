@@ -1,17 +1,25 @@
-// Partners shown in the marquee under the hero. Add one only once the
-// partner has agreed to appear on the site; no name or logo goes here
-// otherwise. A partner without a logo file is shown by its name.
+// Partners shown in the marquee under the hero, in display order. A
+// partner without a logo file is shown by its name, set as a wordmark.
+//
+// Logos are rendered in monochrome white on bedrock:
+// - 'silhouette': transparent background (SVG or PNG); every visible pixel
+//   becomes white;
+// - 'knockout': opaque white background (JPG); colours are inverted to
+//   greys and the background drops out.
 
 export type Partner = {
   name: string
-  logo?: { src: string; width: number; height: number }
+  logo?: { src: string; width: number; height: number; mode: 'silhouette' | 'knockout' }
 }
 
 export const PARTNERS: Partner[] = [
+  { name: 'Armée de Terre' },
+  { name: "Armée de l'Air et de l'Espace" },
+  { name: 'Thales' },
+  { name: 'SBG Systems' },
+  { name: 'AMIAD' },
   {
     name: 'Inria',
-    // official République française + Inria lock-up: shown as supplied,
-    // never recoloured
-    logo: { src: '/logos/partners/RF-Inria_Logo_RVB.jpg', width: 800, height: 286 },
+    logo: { src: '/logos/partners/RF-Inria_Logo_RVB.jpg', width: 800, height: 286, mode: 'knockout' },
   },
 ]

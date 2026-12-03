@@ -315,7 +315,7 @@ html[data-anim='on'] [data-hero-entrance] {
 }
 
 .marquee-track {
-  animation: marquee 40s linear infinite;
+  animation: marquee 60s linear infinite;
 }
 
 .marquee-mask:hover .marquee-track {
