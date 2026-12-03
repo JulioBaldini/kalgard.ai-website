@@ -3,7 +3,7 @@ import Section, { TONES } from './Section'
 // Three figures already published in Field results, set large.
 const HIGHLIGHTS = [
   { value: 'Under 3 m', line: 'Median position error in cruise, computed on board' },
-  { value: '266 g', line: 'One passive module, inside your aircraft' },
+  { value: '266 g', line: 'As a module. Or software only, on your own hardware.' },
   { value: '10 to 200 m', line: 'Holds position from treetop height upward' },
 ]
 
