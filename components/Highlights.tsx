@@ -1,6 +1,6 @@
 import Section, { TONES } from './Section'
 
-// Three figures already published in Field results, set large.
+// Three figures already published in Results, set large.
 const HIGHLIGHTS = [
   { value: 'Under 3 m', line: 'Median position error in cruise, computed on board' },
   { value: '266 g', line: 'As a module. Or software only, on your own hardware.' },

@@ -57,7 +57,7 @@ export default function FieldResults() {
   return (
     <Section
       id="results"
-      label="Field results"
+      label="Results"
       wide={
         <>
           {/* footage and figures share one grid, hairlines between the tiles */}

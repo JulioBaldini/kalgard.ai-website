@@ -21,7 +21,7 @@ export default function CareersPage() {
 
       <section className="px-4 pb-24 pt-32 sm:px-6 lg:px-8 lg:pb-36 lg:pt-40">
         <div className="mx-auto max-w-5xl">
-          <SectionHeader title="Careers" meta="Join the field" tone="dark" />
+          <SectionHeader title="Careers" tone="dark" />
 
           <h1 className="mt-14 max-w-3xl font-display text-2xl font-medium uppercase leading-tight text-ink md:text-h3">
             Join the mission to restore autonomy in flight.{' '}

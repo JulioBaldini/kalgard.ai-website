@@ -3,7 +3,7 @@ import Section, { Lead, TONES } from './Section'
 const PRINCIPLES = [
   {
     title: 'Fits your stack',
-    body: 'Integrates with the autopilots, sensors and C2 you already field.',
+    body: 'Integrates with the autopilots, sensors and C2 you already use.',
   },
   {
     title: 'Module or software',
