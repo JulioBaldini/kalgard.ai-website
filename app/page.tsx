@@ -1,5 +1,6 @@
 import Hero from '@/components/Hero'
 import Mission from '@/components/Mission'
+import Autonomy from '@/components/Autonomy'
 import Technology from '@/components/Technology'
 import FieldResults from '@/components/FieldResults'
 import Careers from '@/components/Careers'
@@ -10,6 +11,7 @@ export default function Home() {
     <main className="min-h-screen bg-bedrock">
       <Hero />
       <Mission />
+      <Autonomy />
       <Technology />
       <FieldResults />
       <Careers />
