@@ -6,7 +6,7 @@ export default function Mission() {
       <Lead
         tone="light"
         strong="We build the navigation intelligence that keeps aircraft on course without GNSS."
-        soft="Each layer compounds: a module, the maps it reads, the swarm it flies in."
+        soft="One aircraft or many, in the conditions where others stop."
       />
     </Section>
   )

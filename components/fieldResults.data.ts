@@ -79,8 +79,8 @@ export const ENVELOPE: Spec[] = [
   {
     id: 'height',
     label: 'Height',
-    value: '10 to 200 m',
-    body: 'Holds its position from under 10 m above the ground to over 200 m.',
+    value: 'From 10 m',
+    body: 'Holds its position from under 10 m above the ground.',
   },
   {
     id: 'agility',

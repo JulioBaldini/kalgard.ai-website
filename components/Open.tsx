@@ -2,12 +2,12 @@ import Section, { Lead, TONES } from './Section'
 
 const PRINCIPLES = [
   {
-    title: 'Any position source',
-    body: 'The swarm layer accepts MerlinSight or a third-party module. Advanced features run on MerlinSight.',
+    title: 'Fits your stack',
+    body: 'Integrates with the autopilots, sensors and C2 you already field.',
   },
   {
     title: 'Module or software',
-    body: 'MerlinSight ships as hardware, or runs on the camera and compute already in your aircraft.',
+    body: 'MerlinSight ships as hardware, or runs on the compute already in your aircraft.',
   },
   {
     title: 'Standard outputs',

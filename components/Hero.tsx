@@ -19,7 +19,7 @@ export default function Hero() {
             <span className="block text-ink/60">for autonomous flight</span>
           </h1>
           <p className="mt-6 max-w-xl font-sans text-lg font-light leading-snug text-ink/80 md:text-xl">
-            One drone that holds its position. Maps that make it hold longer. A swarm that makes it hold everywhere.
+            From a single aircraft to a whole swarm, with or without GNSS.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href="#results" className={BUTTON_PRIMARY}>
