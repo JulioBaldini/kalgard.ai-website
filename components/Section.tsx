@@ -37,8 +37,6 @@ export const LABEL = 'font-sans text-xs font-medium uppercase tracking-[0.2em]'
 type Props = {
   id?: string
   label: string
-  // shown before the label, e.g. '01'
-  index?: string
   tone?: Tone
   children?: ReactNode
   wide?: ReactNode
@@ -63,10 +61,29 @@ export function Ruler({ tone = 'dark' }: { tone?: Tone }) {
   )
 }
 
+// Where the content column starts from md up: a quarter of the width, past
+// a 3rem gutter. The section heading is set at the same offset.
+export const CONTENT_OFFSET = 'md:ml-[calc((100%-3rem)/4+3rem)]'
+
+// Section heading, set like the label on a map's contour line: the text
+// sits in the graduated rule and breaks it, aligned with the content.
+export function ScaleHeading({ label, tone = 'dark' }: { label: string; tone?: Tone }) {
+  const t = TONES[tone]
+  return (
+    <div className="relative">
+      <Ruler tone={tone} />
+      <h2
+        className={`absolute left-0 top-0 -translate-y-1/2 pr-3 md:left-[calc((100%-3rem)/4+3rem)] md:-translate-x-3 md:px-3 ${t.bg} ${LABEL} ${t.label}`}
+      >
+        {label}
+      </h2>
+    </div>
+  )
+}
+
 export default function Section({
   id,
   label,
-  index,
   tone = 'dark',
   children,
   wide,
@@ -76,16 +93,9 @@ export default function Section({
   return (
     <section id={id} className={`${t.bg} scroll-mt-16 px-4 sm:px-6 lg:px-8 ${className}`}>
       <div className="mx-auto max-w-5xl">
-        <Ruler tone={tone} />
-        <div className="grid gap-6 pt-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
-          <h2 className={`flex items-center gap-3 self-start md:sticky md:top-10 ${LABEL} ${t.label}`}>
-            <span className={`h-1.5 w-1.5 shrink-0 ${tone === 'dark' ? 'bg-clay' : 'bg-bedrock/65'}`} aria-hidden="true" />
-            {index && <span className="tabular-nums opacity-70">{index}</span>}
-            <span>{label}</span>
-          </h2>
-          {children && <div className="min-w-0">{children}</div>}
-        </div>
-        {wide && <div className="mt-12">{wide}</div>}
+        <ScaleHeading label={label} tone={tone} />
+        {children && <div className={`mt-8 min-w-0 md:mt-10 ${CONTENT_OFFSET}`}>{children}</div>}
+        {wide && <div className="mt-10">{wide}</div>}
       </div>
     </section>
   )

@@ -2,7 +2,7 @@ import Section, { Lead } from './Section'
 
 export default function Mission() {
   return (
-    <Section index="01" id="mission" label="Mission" tone="light">
+    <Section id="mission" label="Mission" tone="light">
       <Lead
         tone="light"
         strong="We build the navigation intelligence that keeps aircraft on course without GNSS."

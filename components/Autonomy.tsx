@@ -7,7 +7,7 @@ import { PRODUCTS } from './autonomy.data'
 export default function Autonomy() {
   const t = TONES.dark
   return (
-    <Section index="03" id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
+    <Section id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
       <Lead
         strong="Three products, one system."
         soft="Each one works alone. Together they go further."

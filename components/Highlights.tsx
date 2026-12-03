@@ -10,7 +10,7 @@ const HIGHLIGHTS = [
 export default function Highlights() {
   const t = TONES.light
   return (
-    <Section index="02" id="highlights" label="Highlights" tone="light" className="pb-16 lg:pb-20"
+    <Section id="highlights" label="Highlights" tone="light" className="pb-16 lg:pb-20"
       wide={
         /* three readouts side by side, split by fine vertical rules */
         <dl className="grid gap-8 md:grid-cols-3 md:gap-0">
