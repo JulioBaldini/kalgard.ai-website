@@ -65,16 +65,15 @@ export default function FieldResults() {
             <Footage clip={forest} className="md:col-span-4 md:min-h-[24rem]" />
             <SpecTile spec={spec('accuracy')} className="md:col-span-2" />
 
-            <SpecTile spec={spec('height')} className="md:col-span-3" />
-            <SpecTile spec={spec('agility')} className="md:col-span-3" />
+            <SpecTile spec={spec('continuity')} className="md:col-span-2" />
+            <SpecTile spec={spec('height')} className="md:col-span-2" />
+            <SpecTile spec={spec('agility')} className="md:col-span-2" />
 
             <SpecTile spec={spec('weather')} className="md:col-span-2" />
             <Footage clip={fog} className="md:col-span-4 md:min-h-[22rem]" />
 
             <Footage clip={mountain} className="md:col-span-3 md:min-h-[20rem]" />
             <Footage clip={roads} className="md:col-span-3 md:min-h-[20rem]" />
-
-            <SpecTile spec={spec('continuity')} className="md:col-span-6" />
           </div>
 
           <div className="mt-12 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
