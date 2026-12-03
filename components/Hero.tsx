@@ -1,11 +1,11 @@
 import Header from './Header'
-import HeroSwarm from './HeroSwarm'
+import TopoReveal from './TopoReveal'
 import { BUTTON_PRIMARY, BUTTON_SECONDARY } from './Section'
 
 export default function Hero() {
   return (
     <section id="home" className="relative h-screen overflow-hidden bg-bedrock">
-      <HeroSwarm />
+      <TopoReveal />
 
       {/* scrim: darkens the bottom-left so nothing fights the title */}
       <div className="pointer-events-none absolute inset-0 z-[5] bg-gradient-to-t from-bedrock via-bedrock/40 to-transparent" />
