@@ -7,7 +7,7 @@ import { PRODUCTS } from './autonomy.data'
 export default function Autonomy() {
   const t = TONES.dark
   return (
-    <Section id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
+    <Section index="03" id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
       <Lead
         strong="Three products, one system."
         soft="Each one works alone. Together they go further."
@@ -18,7 +18,7 @@ export default function Autonomy() {
           <li key={p.id} className={`border-t py-8 md:py-10 ${t.rule}`}>
             <p className={`${LABEL} ${t.label}`}>{p.label}</p>
             <h3 className={`mt-4 ${LEAD_SMALL} ${t.text}`}>
-              {p.name} <span className={t.muted}>{p.claim}</span>
+              {p.name} <span className={t.accent}>{p.claim}</span>
             </h3>
             <p className={`mt-4 max-w-2xl font-sans text-base font-light leading-relaxed ${t.muted}`}>
               {p.body}

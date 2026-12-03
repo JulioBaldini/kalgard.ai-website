@@ -10,7 +10,7 @@ const HIGHLIGHTS = [
 export default function Highlights() {
   const t = TONES.light
   return (
-    <Section id="highlights" label="Highlights" tone="light" className="pb-16 lg:pb-20">
+    <Section index="02" id="highlights" label="Highlights" tone="light" className="pb-16 lg:pb-20">
       <dl>
         {HIGHLIGHTS.map(({ value, line }, i) => (
           <div
