@@ -24,8 +24,6 @@ export const PARTNERS: Partner[] = [
     name: "Armée de l'Air et de l'Espace",
     logo: { src: '/logos/partners/armee-de-l-air-et-de-l-espace.png', width: 330, height: 240, mode: 'silhouette', emblem: true },
   },
-  { name: 'Thales' },
-  { name: 'SBG Systems' },
   {
     name: 'AMIAD',
     logo: { src: '/logos/partners/amiad.png', width: 282, height: 240, mode: 'silhouette', emblem: true },
