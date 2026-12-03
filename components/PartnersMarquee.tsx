@@ -25,7 +25,9 @@ function Item({ partner, hidden }: { partner: Partner; hidden: boolean }) {
           alt={hidden ? '' : partner.name}
           width={partner.logo.width}
           height={partner.logo.height}
-          className={`h-8 w-auto opacity-60 transition-opacity duration-300 group-hover:opacity-100 md:h-10 ${
+          className={`w-auto opacity-60 transition-opacity duration-300 group-hover:opacity-100 ${
+            partner.logo.emblem ? 'h-14 md:h-16' : 'h-8 md:h-10'
+          } ${
             LOGO_FILTER[partner.logo.mode]
           }`}
         />
