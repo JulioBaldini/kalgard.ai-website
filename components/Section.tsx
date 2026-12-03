@@ -45,6 +45,24 @@ type Props = {
   className?: string
 }
 
+// Top edge of a section, drawn as a surveyor's scale: a hairline with a
+// short tick every 12 px and a longer one every 96 px.
+export function Ruler({ tone = 'dark' }: { tone?: Tone }) {
+  return (
+    <div
+      aria-hidden="true"
+      className={`h-2.5 w-full ${tone === 'dark' ? 'text-ink/20' : 'text-bedrock/25'}`}
+      style={{
+        backgroundImage:
+          'linear-gradient(currentColor, currentColor), repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 12px), repeating-linear-gradient(to right, currentColor 0 1px, transparent 1px 96px)',
+        backgroundSize: '100% 1px, 100% 5px, 100% 10px',
+        backgroundRepeat: 'no-repeat, repeat-x, repeat-x',
+        backgroundPosition: 'top left, top left, top left',
+      }}
+    />
+  )
+}
+
 export default function Section({
   id,
   label,
@@ -57,11 +75,13 @@ export default function Section({
   const t = TONES[tone]
   return (
     <section id={id} className={`${t.bg} scroll-mt-16 px-4 sm:px-6 lg:px-8 ${className}`}>
-      <div className={`mx-auto max-w-5xl border-t pt-6 ${t.rule}`}>
-        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
-          <h2 className={`${LABEL} ${t.label}`}>
-            {index && <span className="mr-3 tabular-nums opacity-70">{index}</span>}
-            {label}
+      <div className="mx-auto max-w-5xl">
+        <Ruler tone={tone} />
+        <div className="grid gap-6 pt-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
+          <h2 className={`flex items-center gap-3 self-start md:sticky md:top-10 ${LABEL} ${t.label}`}>
+            <span className={`h-1.5 w-1.5 shrink-0 ${tone === 'dark' ? 'bg-clay' : 'bg-bedrock/65'}`} aria-hidden="true" />
+            {index && <span className="tabular-nums opacity-70">{index}</span>}
+            <span>{label}</span>
           </h2>
           {children && <div className="min-w-0">{children}</div>}
         </div>

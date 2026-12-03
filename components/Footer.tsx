@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import ContactForm from './ContactForm'
+import { Ruler } from './Section'
 
 const contacts = [
   { role: 'Engineering', name: 'Jules', emails: ['jules@kalgard.ai'] },
@@ -9,9 +10,11 @@ const contacts = [
 export default function Footer() {
   return (
     <footer id="contact" className="scroll-mt-16 bg-bedrock px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
-      <div className="mx-auto max-w-5xl border-t border-ink/15 pt-6">
-        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
-          <h2 className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
+      <div className="mx-auto max-w-5xl">
+        <Ruler />
+        <div className="grid gap-6 pt-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
+          <h2 className="flex items-center gap-3 self-start font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
+            <span className="h-1.5 w-1.5 shrink-0 bg-clay" aria-hidden="true" />
             Contact
           </h2>
 
