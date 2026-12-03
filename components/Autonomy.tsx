@@ -1,48 +1,34 @@
-import SectionHeader from './SectionHeader'
+import Section, { LEAD_SMALL, LABEL, Lead, TONES } from './Section'
 import StatusBadge from './StatusBadge'
-import PackMotif from './PackMotif'
 import { PRODUCTS } from './autonomy.data'
 
-// One chain, three products. Three columns on large screens, stacked on
-// mobile; a rule runs through the markers to show they follow on.
+// Three products, one system: an intro, then the three blocks in the same
+// format. The MerlinSight render follows straight after (Module).
 export default function Autonomy() {
+  const t = TONES.dark
   return (
-    <section id="autonomy" className="bg-bedrock px-4 py-24 sm:px-6 lg:px-8 lg:py-36">
-      <div className="mx-auto max-w-5xl">
-        <SectionHeader title="Autonomy" meta="From one drone to the pack" tone="dark" />
+    <Section id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
+      <Lead
+        strong="Three products, one system."
+        soft="Each one works alone. Together they take a pack across terrain no single drone can cross."
+      />
 
-        <h3 className="mt-14 font-display text-2xl font-medium uppercase leading-none text-ink md:text-h3">
-          One chain. Three products.
-        </h3>
-
-        <ol className="relative mt-16 grid gap-12 md:grid-cols-3 md:gap-8">
-          {/* the chain: vertical on mobile, horizontal from md */}
-          <span
-            className="absolute bottom-2 left-[3px] top-2 w-px bg-clay/40 md:bottom-auto md:left-0 md:right-0 md:top-[3px] md:h-px md:w-auto"
-            aria-hidden="true"
-          />
-          {PRODUCTS.map((p) => (
-            <li key={p.id} className="relative pl-8 md:pl-0 md:pt-10">
-              <span
-                className={`absolute left-0 top-1 h-2 w-2 md:top-0 ${
-                  p.status === 'development' ? 'border border-clay bg-bedrock' : 'bg-marker'
-                }`}
-                aria-hidden="true"
-              />
-              <h4 className="font-display text-h3 font-medium leading-none text-ink">
-                {p.name}
-              </h4>
-              <p className="mt-4 font-sans text-base font-light leading-relaxed text-ink/70">
-                {p.line}
-              </p>
-              <div className="mt-5">
-                <StatusBadge status={p.status} />
-              </div>
-              {p.id === 'swarm' && <PackMotif className="mt-8 w-48" />}
-            </li>
-          ))}
-        </ol>
-      </div>
-    </section>
+      <ul className="mt-12 md:mt-16">
+        {PRODUCTS.map((p) => (
+          <li key={p.id} className={`border-t py-8 md:py-10 ${t.rule}`}>
+            <p className={`${LABEL} ${t.label}`}>{p.label}</p>
+            <h3 className={`mt-4 ${LEAD_SMALL} ${t.text}`}>
+              {p.name} <span className={t.muted}>{p.claim}</span>
+            </h3>
+            <p className={`mt-4 max-w-2xl font-sans text-base font-light leading-relaxed ${t.muted}`}>
+              {p.body}
+            </p>
+            <div className="mt-5">
+              <StatusBadge status={p.status} note={p.statusNote} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Section>
   )
 }
