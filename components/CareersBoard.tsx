@@ -29,7 +29,7 @@ const PALETTES: Record<Tone, Palette> = {
     title: 'text-ink',
     label: 'text-clay',
     bodyText: 'text-ink/70',
-    faded: 'text-ink/50',
+    faded: 'text-ink/55',
     fadedHover: 'group-hover:text-ink',
     chipIdle: 'border-loam text-ink/60 hover:border-clay hover:text-ink',
     bulletAlt: 'bg-clay',
@@ -93,7 +93,7 @@ function FilterBar({
                     setFilters({ ...filters, [key]: value === 'All' ? '' : value })
                   }
                   className={`border px-4 py-1.5 font-sans text-xs font-medium uppercase tracking-wide transition-colors ${
-                    active ? 'border-marker bg-marker text-ink' : palette.chipIdle
+                    active ? 'border-ink bg-ink text-bedrock' : palette.chipIdle
                   }`}
                 >
                   {value}
@@ -116,7 +116,7 @@ function OpeningRow({ opening, palette }: { opening: Opening; palette: Palette }
       >
         <div>
           <h3
-            className={`font-display text-2xl font-medium uppercase leading-none transition-colors group-hover:text-marker md:text-h3 ${palette.title}`}
+            className={`font-display text-2xl font-medium leading-tight transition-colors group-hover:text-ink/70 md:text-h3 ${palette.title}`}
           >
             {opening.title}
           </h3>
