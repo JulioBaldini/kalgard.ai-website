@@ -6,6 +6,7 @@ import { Menu, X } from 'lucide-react'
 
 const NAV_LINKS: [string, string][] = [
   ['Mission', '/#mission'],
+  ['Autonomy', '/#autonomy'],
   ['Technology', '/#technology'],
   ['Results', '/#results'],
   ['Careers', '/#careers'],
@@ -44,10 +45,10 @@ export default function Header() {
               ))}
             </ul>
             <a
-              href="#contact"
+              href="/#contact"
               className="bg-marker px-5 py-2 font-sans text-sm font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
             >
-              Contact us
+              Contact
             </a>
           </nav>
 
@@ -109,11 +110,11 @@ export default function Header() {
           </ul>
 
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setOpen(false)}
             className="block bg-marker py-4 text-center font-sans text-base font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
           >
-            Contact us
+            Contact
           </a>
         </nav>
       </div>
