@@ -5,7 +5,7 @@ import { getBoardOpenings } from '@/lib/careers'
 export default function Careers() {
   const t = TONES.dark
   return (
-    <Section index="07" id="careers" label="Careers">
+    <Section id="careers" label="Careers">
       <Lead
         strong="Join the mission to restore autonomy in flight."
         soft="For France, Europe and Ukraine."

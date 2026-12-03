@@ -34,38 +34,15 @@ export const LABEL = 'font-sans text-xs font-medium uppercase tracking-[0.2em]'
 type Props = {
   id?: string
   label: string
-  // survey-style index shown before the label, e.g. '01'
-  index?: string
   tone?: Tone
   children?: ReactNode
   wide?: ReactNode
   className?: string
 }
 
-// Heading row of a section, read like a survey marker: a square, the index,
-// the label, then a rule running to the edge.
-export function Marker({ label, index, tone = 'dark' }: { label: string; index?: string; tone?: Tone }) {
-  const t = TONES[tone]
-  const square = tone === 'dark' ? 'bg-clay' : 'bg-bedrock/65'
-  const rule = tone === 'dark' ? 'bg-ink/15' : 'bg-bedrock/15'
-  return (
-    <div className="flex items-center gap-3">
-      <span className={`h-1.5 w-1.5 shrink-0 ${square}`} aria-hidden="true" />
-      {index && (
-        <span className={`font-display text-sm font-medium tabular-nums ${t.label}`} aria-hidden="true">
-          {index}
-        </span>
-      )}
-      <h2 className={`${LABEL} ${t.label}`}>{label}</h2>
-      <span className={`h-px flex-1 ${rule}`} aria-hidden="true" />
-    </div>
-  )
-}
-
 export default function Section({
   id,
   label,
-  index,
   tone = 'dark',
   children,
   wide,
@@ -74,17 +51,19 @@ export default function Section({
   const t = TONES[tone]
   return (
     <section id={id} className={`${t.bg} scroll-mt-16 px-4 sm:px-6 lg:px-8 ${className}`}>
-      <div className="mx-auto max-w-5xl">
-        <Marker label={label} index={index} tone={tone} />
-        {children && <div className="mt-8 min-w-0 md:mt-10">{children}</div>}
+      <div className={`mx-auto max-w-5xl border-t pt-6 ${t.rule}`}>
+        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
+          <h2 className={`${LABEL} ${t.label}`}>{label}</h2>
+          {children && <div className="min-w-0">{children}</div>}
+        </div>
         {wide && <div className="mt-12">{wide}</div>}
       </div>
     </section>
   )
 }
 
-// The main statement of a block: the claim in display type, then its
-// explanation on its own line, smaller, in body type.
+// The main statement of a block: a claim in full tone, then its explanation
+// muted, both at the same size.
 export function Lead({
   strong,
   soft,
@@ -96,16 +75,12 @@ export function Lead({
 }) {
   const t = TONES[tone]
   return (
-    <div className="max-w-4xl">
-      <p className={`font-display text-3xl font-medium leading-[1.05] md:text-[44px] ${t.text}`}>
-        {strong}
-      </p>
-      {soft && (
-        <p className={`mt-4 max-w-2xl font-sans text-lg font-light leading-relaxed md:text-xl ${t.muted}`}>
-          {soft}
-        </p>
-      )}
-    </div>
+    <p
+      className={`font-display text-3xl font-medium leading-[1.05] md:text-[44px] ${t.text}`}
+    >
+      {strong}
+      {soft && <span className={t.muted}> {soft}</span>}
+    </p>
   )
 }
 

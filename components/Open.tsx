@@ -22,7 +22,7 @@ const PRINCIPLES = [
 export default function Open() {
   const t = TONES.dark
   return (
-    <Section index="04" id="open" label="Open by design">
+    <Section id="open" label="Open by design">
       <Lead
         strong="We don't build drones."
         soft="We make the ones you field go further."
