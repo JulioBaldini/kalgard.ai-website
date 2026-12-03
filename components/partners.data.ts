@@ -20,7 +20,10 @@ export const PARTNERS: Partner[] = [
     name: 'Armée de Terre',
     logo: { src: '/logos/partners/armee-de-terre.png', width: 310, height: 240, mode: 'silhouette', emblem: true },
   },
-  { name: "Armée de l'Air et de l'Espace" },
+  {
+    name: "Armée de l'Air et de l'Espace",
+    logo: { src: '/logos/partners/armee-de-l-air-et-de-l-espace.png', width: 330, height: 240, mode: 'silhouette', emblem: true },
+  },
   { name: 'Thales' },
   { name: 'SBG Systems' },
   { name: 'AMIAD' },
