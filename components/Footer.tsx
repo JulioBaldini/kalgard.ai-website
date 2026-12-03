@@ -8,27 +8,22 @@ const contacts = [
 
 export default function Footer() {
   return (
-    <footer id="contact" className="border-t border-loam bg-bedrock px-4 py-20 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-5xl">
-        <h2 className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
-          Contact
-        </h2>
-        <div className="mt-3 h-px w-10 bg-clay/40" />
+    <footer id="contact" className="scroll-mt-16 bg-bedrock px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div className="mx-auto max-w-5xl border-t border-ink/15 pt-6">
+        <div className="grid gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,3fr)] md:gap-12">
+          <h2 className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
+            Contact
+          </h2>
 
-        <div className="mt-10 grid gap-14 lg:grid-cols-5">
-          <div className="lg:col-span-3">
-            <ContactForm />
-          </div>
-
-          <div className="lg:col-span-2">
+          <div className="min-w-0">
             <a
               href="mailto:contact@kalgard.ai"
-              className="block w-fit font-display text-2xl font-medium uppercase leading-none text-ink transition-colors hover:text-marker md:text-h3"
+              className="block w-fit font-display text-3xl font-medium leading-none text-ink transition-colors hover:text-ink/70 md:text-[44px]"
             >
               contact@kalgard.ai
             </a>
 
-            <div className="mt-12 grid gap-8">
+            <div className="mt-8 grid gap-6 sm:grid-cols-2">
               {contacts.map(({ role, name, emails }) => (
                 <div key={role}>
                   <p className="font-sans text-xs font-medium uppercase tracking-[0.2em] text-clay">
@@ -38,13 +33,17 @@ export default function Footer() {
                     <a
                       key={email}
                       href={`mailto:${email}`}
-                      className="mt-3 block w-fit break-all font-sans text-base text-ink/80 transition-colors hover:text-marker"
+                      className="mt-3 block w-fit break-all font-sans text-base text-ink/80 transition-colors hover:text-ink"
                     >
                       {email}
                     </a>
                   ))}
                 </div>
               ))}
+            </div>
+
+            <div className="mt-12">
+              <ContactForm />
             </div>
           </div>
         </div>
@@ -57,7 +56,7 @@ export default function Footer() {
             height={304}
             className="h-6 w-auto self-start invert"
           />
-          <div className="font-sans text-xs font-light text-ink/40">
+          <div className="font-sans text-xs font-light text-ink/55">
             <p>Paris, France · INRIA-incubated · © 2026 Kalgard. All rights reserved.</p>
           </div>
         </div>
