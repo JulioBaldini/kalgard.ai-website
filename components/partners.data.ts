@@ -25,6 +25,10 @@ export const PARTNERS: Partner[] = [
     logo: { src: '/logos/partners/armee-de-l-air-et-de-l-espace.png', width: 330, height: 240, mode: 'silhouette', emblem: true },
   },
   {
+    name: 'Marine Nationale',
+    logo: { src: '/logos/partners/marine-nationale.png', width: 180, height: 240, mode: 'silhouette', emblem: true },
+  },
+  {
     name: 'AMIAD',
     logo: { src: '/logos/partners/amiad.png', width: 282, height: 240, mode: 'silhouette', emblem: true },
   },
