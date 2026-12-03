@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
     label: 'Collective',
     name: 'Swarm.',
     claim: 'Many aircraft, flying as one.',
-    body: 'Flight behaviours that move a group through night, water, snow and cloud.',
+    body: 'Flight behaviours that move a group.',
     status: 'development',
     statusNote: 'first flight 2027',
   },
