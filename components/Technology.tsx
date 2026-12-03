@@ -39,11 +39,10 @@ export default function Technology() {
               MerlinSight
             </h3>
             <p className="mt-6 max-w-md font-sans text-lg font-light leading-relaxed text-ink/80">
-              One onboard module, three capabilities. It sits on the aircraft, watches
-              the terrain, and answers the questions GNSS no longer can.
+              One onboard module. Passive sensing. 266 g.
             </p>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-              {['Passive, no emission', 'Platform-agnostic', '266 g'].map(
+              {['Passive sensing', 'Platform-agnostic', '266 g'].map(
                 (s) => (
                   <li
                     key={s}
@@ -90,6 +89,15 @@ export default function Technology() {
             </article>
           ))}
         </div>
+
+        <aside className="mt-px flex flex-col gap-4 border border-loam bg-loam/30 p-8 md:flex-row md:items-baseline md:gap-10">
+          <p className="shrink-0 font-sans text-xs font-medium uppercase tracking-[0.2em] text-marker">
+            Next: the pack
+          </p>
+          <p className="font-sans text-base font-light leading-relaxed text-ink/80">
+            MerlinSight modules that navigate as one. Coming to flight in 2027.
+          </p>
+        </aside>
       </div>
     </section>
   )
