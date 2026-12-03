@@ -36,9 +36,7 @@ website-KALGARD/
 │   ├── Features.tsx             # Feature highlights
 │   ├── Contact.tsx              # Contact form
 │   └── Footer.tsx               # Site footer
-├── content/                      # Markdown content
-│   ├── applications.md          # Application use cases
-│   └── technical-overview.md    # Technical documentation
+├── content/                      # Careers offers and news
 ├── public/                       # Static assets
 │   ├── logos/                   # Brand assets
 │   ├── media/                   # Images, videos, screenshots

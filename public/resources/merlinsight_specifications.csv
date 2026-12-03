@@ -1,6 +1,0 @@
-Specification,Value,Description
-Operational Focus,GNSS-degraded UAV navigation,Resilient onboard localization when satellite positioning cannot be trusted
-Correction Approach,Map-based correction,Uses observed environmental features and trusted reference data
-Validation,Flight tested,Localization error below 5 m observed in test flights
-Defense Context,Validated,Includes evaluation in a defense context
-Integration,UAV onboard module,Designed for practical aircraft integration
