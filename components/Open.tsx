@@ -25,7 +25,7 @@ export default function Open() {
     <Section id="open" label="Open by design">
       <Lead
         strong="We don't build drones."
-        soft="We make the ones you field go further."
+        soft="We make the ones you already fly go further."
       />
       <p className={`mt-6 max-w-2xl font-sans text-lg font-light leading-relaxed ${t.muted}`}>
         Kalgard builds no airframes, radios or mission software. Our layer sits on top of the
