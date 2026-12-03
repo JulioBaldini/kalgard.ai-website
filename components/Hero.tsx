@@ -1,5 +1,6 @@
 import Header from './Header'
 import TopoReveal from './TopoReveal'
+import HeroVideo from './HeroVideo'
 
 // Trust line under the call to action. The army mention's wording is still
 // being validated: set ARMY_MENTION to null to take it off the page.
@@ -12,9 +13,11 @@ const TRUST_MENTIONS = ['Flight-proven', ARMY_MENTION, 'INRIA Startup Studio'].f
 export default function Hero() {
   return (
     <section id="home" className="relative h-screen overflow-hidden bg-bedrock">
+      {/* topo stays underneath as the fallback when the footage is not playing */}
       <TopoReveal />
+      <HeroVideo />
 
-      {/* scrim: darkens the bottom-left so the topo lines don't fight the title */}
+      {/* scrim: darkens the bottom-left so nothing fights the title */}
       <div className="pointer-events-none absolute inset-0 z-[5] bg-gradient-to-t from-bedrock via-bedrock/40 to-transparent" />
 
       <Header />
