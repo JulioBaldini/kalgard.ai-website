@@ -1,5 +1,8 @@
 'use client'
 
+// Not mounted anywhere for now: taken out of the hero (2026-12-03), kept
+// to be placed elsewhere on the site.
+
 import { TOPO_DESKTOP, TOPO_MOBILE, type TopoVariant } from './topoReveal.data'
 
 const POINT_SIZE = 8

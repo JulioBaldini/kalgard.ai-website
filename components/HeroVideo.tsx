@@ -3,9 +3,8 @@
 import { useEffect, useRef, useState } from 'react'
 
 // Looping flight footage behind the hero title. It fades in only once it is
-// actually playing, so the topographic background underneath stays as the
-// fallback while it loads, if it fails, under reduced motion or with the
-// data saver on. Kept at low opacity over bedrock so it reads as a dark
+// actually playing, so plain bedrock shows while it loads, if it fails,
+// under reduced motion or with the data saver on. Kept at low opacity over bedrock so it reads as a dark
 // backdrop. The 640 px encode serves small screens.
 const SOURCES = {
   small: '/videos/hero/hero-640.mp4',

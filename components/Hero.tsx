@@ -1,5 +1,4 @@
 import Header from './Header'
-import TopoReveal from './TopoReveal'
 import HeroVideo from './HeroVideo'
 
 // Trust line under the call to action. The army mention's wording is still
@@ -13,8 +12,7 @@ const TRUST_MENTIONS = ['Flight-proven', ARMY_MENTION, 'INRIA Startup Studio'].f
 export default function Hero() {
   return (
     <section id="home" className="relative h-screen overflow-hidden bg-bedrock">
-      {/* topo stays underneath as the fallback when the footage is not playing */}
-      <TopoReveal />
+      {/* plain bedrock shows while the footage is not playing */}
       <HeroVideo />
 
       {/* scrim: darkens the bottom-left so nothing fights the title */}
