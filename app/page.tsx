@@ -1,25 +1,29 @@
 import Hero from '@/components/Hero'
-import PartnersMarquee from '@/components/PartnersMarquee'
+import Partners from '@/components/Partners'
 import Mission from '@/components/Mission'
+import Highlights from '@/components/Highlights'
 import Autonomy from '@/components/Autonomy'
 import Module from '@/components/Module'
+import Open from '@/components/Open'
 import FieldResults from '@/components/FieldResults'
-import InsideYourAircraft from '@/components/InsideYourAircraft'
-import Europe from '@/components/Europe'
+import Company from '@/components/Company'
 import Careers from '@/components/Careers'
 import Footer from '@/components/Footer'
 
+// Backgrounds: dark, then light for Mission and Highlights, then dark to the
+// end (two changes).
 export default function Home() {
   return (
     <main className="min-h-screen bg-bedrock">
       <Hero />
-      <PartnersMarquee />
+      <Partners />
       <Mission />
+      <Highlights />
       <Autonomy />
       <Module />
+      <Open />
       <FieldResults />
-      <InsideYourAircraft />
-      <Europe />
+      <Company />
       <Careers />
       <Footer />
     </main>

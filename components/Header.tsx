@@ -7,7 +7,9 @@ import { Menu, X } from 'lucide-react'
 const NAV_LINKS: [string, string][] = [
   ['Mission', '/#mission'],
   ['Autonomy', '/#autonomy'],
+  ['Open', '/#open'],
   ['Results', '/#results'],
+  ['Company', '/#company'],
   ['Careers', '/#careers'],
 ]
 
@@ -30,13 +32,13 @@ export default function Header() {
           </a>
 
           {/* desktop nav */}
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav className="hidden items-center gap-8 lg:flex">
             <ul className="flex items-center gap-8">
               {NAV_LINKS.map(([label, href]) => (
                 <li key={href}>
                   <a
                     href={href}
-                    className="font-sans text-sm font-medium uppercase tracking-wide text-bedrock/70 transition-colors hover:font-bold hover:text-bedrock"
+                    className="font-sans text-[13px] font-medium uppercase tracking-[0.12em] text-bedrock/70 transition-colors hover:text-bedrock"
                   >
                     {label}
                   </a>
@@ -45,7 +47,7 @@ export default function Header() {
             </ul>
             <a
               href="#contact"
-              className="bg-marker px-5 py-2 font-sans text-sm font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
+              className="bg-marker px-5 py-2 font-sans text-[13px] font-semibold uppercase tracking-[0.12em] text-bedrock transition-colors hover:bg-salmon-2"
             >
               Contact
             </a>
@@ -56,7 +58,7 @@ export default function Header() {
             type="button"
             onClick={() => setOpen(true)}
             aria-label="Open menu"
-            className="text-bedrock md:hidden"
+            className="text-bedrock lg:hidden"
           >
             <Menu className="h-7 w-7" />
           </button>
@@ -65,7 +67,7 @@ export default function Header() {
 
       {/* mobile overlay menu */}
       <div
-        className={`fixed inset-0 z-[60] bg-bedrock transition-all duration-300 md:hidden ${
+        className={`fixed inset-0 z-[60] bg-bedrock transition-all duration-300 lg:hidden ${
           open ? 'visible opacity-100' : 'invisible opacity-0'
         }`}
       >
@@ -100,7 +102,7 @@ export default function Header() {
                 <a
                   href={href}
                   onClick={() => setOpen(false)}
-                  className="block py-4 font-display text-4xl font-medium uppercase tracking-wide text-ink transition-colors hover:text-marker"
+                  className="block py-4 font-display text-4xl font-medium text-ink transition-colors hover:text-ink/70"
                 >
                   {label}
                 </a>
@@ -111,7 +113,7 @@ export default function Header() {
           <a
             href="#contact"
             onClick={() => setOpen(false)}
-            className="block bg-marker py-4 text-center font-sans text-base font-semibold uppercase tracking-wide text-ink transition-colors hover:bg-salmon-2"
+            className="block bg-marker py-4 text-center font-sans text-[13px] font-semibold uppercase tracking-[0.12em] text-bedrock transition-colors hover:bg-salmon-2"
           >
             Contact
           </a>
