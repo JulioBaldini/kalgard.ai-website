@@ -3,14 +3,14 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const siteUrl = 'https://kalgard.ai'
-const siteTitle = 'Kalgard | GNSS-denied UAV navigation'
+const siteTitle = 'Kalgard | Aerial autonomy for GNSS-denied flight'
 const siteDescription =
-  'Resilient onboard UAV navigation and georeferencing technologies for GPS-denied and GNSS-degraded environments, built by Kalgard.'
+  'Kalgard delivers aerial autonomy: vision-based navigation that holds when GNSS goes dark, from one drone to the pack.'
 
 export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
-  keywords: 'MerlinSight, MerlinSight MS-1, MerlinSight MS-2, MerlinSight MS-3, Kalgard, INRIA, UAV navigation, GPS-denied navigation, GNSS-degraded navigation, resilient navigation',
+  keywords: 'Kalgard, aerial autonomy, drone autonomy, MerlinSight, MerlinSight MS-1, MerlinSight MS-2, MerlinSight MS-3, INRIA, UAV navigation, GPS-denied navigation, GNSS-degraded navigation, resilient navigation',
   authors: [{ name: 'Kalgard' }],
   creator: 'Kalgard',
   publisher: 'Kalgard',
