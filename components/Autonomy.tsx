@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import SectionHeader from './SectionHeader'
 import StatusBadge from './StatusBadge'
 import PackMotif from './PackMotif'
@@ -12,19 +11,9 @@ export default function Autonomy() {
       <div className="mx-auto max-w-5xl">
         <SectionHeader title="Autonomy" meta="From one drone to the pack" tone="dark" />
 
-        <div className="mt-14 grid items-center gap-10 md:grid-cols-2">
-          <h3 className="font-display text-2xl font-medium uppercase leading-none text-ink md:text-h3">
-            One chain. Three products.
-          </h3>
-          {/* product render: transparent background sits directly on bedrock */}
-          <Image
-            src="/media/renders/merlinsight-mk2-r100.png"
-            alt="MerlinSight onboard module"
-            width={1448}
-            height={1086}
-            className="w-full max-w-md md:justify-self-end"
-          />
-        </div>
+        <h3 className="mt-14 font-display text-2xl font-medium uppercase leading-none text-ink md:text-h3">
+          One chain. Three products.
+        </h3>
 
         <ol className="relative mt-16 grid gap-12 md:grid-cols-3 md:gap-8">
           {/* the chain: vertical on mobile, horizontal from md */}
