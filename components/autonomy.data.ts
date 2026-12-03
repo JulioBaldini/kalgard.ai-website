@@ -24,7 +24,7 @@ export const PRODUCTS: Product[] = [
     label: 'Position',
     name: 'MerlinSight.',
     claim: 'Know where you are without GNSS.',
-    body: 'Turns what a camera sees into a position for the autopilot. Passive, computed on board. Ships as a 266\u00a0g module, or as software on the camera and compute you already fly.',
+    body: 'Turns what a camera sees into a position for the autopilot. Passive, computed on board. Ships as a 266\u00a0g module, or as software on the sensors and compute you already fly.',
     status: 'flying',
   },
   {
