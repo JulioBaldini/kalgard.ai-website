@@ -5,7 +5,7 @@ import './globals.css'
 const siteUrl = 'https://kalgard.ai'
 const siteTitle = 'Kalgard | Aerial autonomy for GNSS-denied flight'
 const siteDescription =
-  'Kalgard delivers aerial autonomy: vision-based navigation that holds when GNSS goes dark, from one drone to the pack.'
+  'Kalgard delivers aerial autonomy: vision-based navigation that holds when GNSS goes dark, from one drone to the swarm.'
 
 export const metadata: Metadata = {
   title: siteTitle,

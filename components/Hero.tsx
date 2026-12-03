@@ -20,7 +20,7 @@ export default function Hero() {
             <span className="block text-ink/60">for GNSS-denied flight</span>
           </h1>
           <p className="mt-6 max-w-xl font-sans text-lg font-light leading-snug text-ink/80 md:text-xl">
-            When one drone sees, the whole pack knows where it is.
+            When one drone sees, the whole swarm knows where it is.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href="#results" className={BUTTON_PRIMARY}>

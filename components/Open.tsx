@@ -3,7 +3,7 @@ import Section, { Lead, TONES } from './Section'
 const PRINCIPLES = [
   {
     title: 'Any position source',
-    body: 'The pack layer accepts MerlinSight or a third-party module. Advanced features run on MerlinSight.',
+    body: 'The swarm layer accepts MerlinSight or a third-party module. Advanced features run on MerlinSight.',
   },
   {
     title: 'Standard outputs',

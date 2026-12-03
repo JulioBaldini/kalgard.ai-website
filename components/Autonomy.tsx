@@ -10,7 +10,7 @@ export default function Autonomy() {
     <Section id="autonomy" label="Autonomy" className="pt-16 lg:pt-20">
       <Lead
         strong="Three products, one system."
-        soft="Each one works alone. Together they take a pack across terrain no single drone can cross."
+        soft="Each one works alone. Together they take a swarm across terrain no single drone can cross."
       />
 
       <ul className="mt-12 md:mt-16">

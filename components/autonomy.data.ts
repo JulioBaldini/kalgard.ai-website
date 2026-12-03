@@ -37,10 +37,10 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'swarm',
-    label: 'Pack',
+    label: 'Collective',
     name: 'Swarm.',
     claim: 'One sees, all arrive.',
-    body: 'Sensor fusion across every drone: when one holds its fix, the whole pack knows where it is. Our navigation doctrines, proprietary models that read the Supermap below, decide how the pack moves through night, water, snow and cloud.',
+    body: 'Sensor fusion across every drone: when one holds its fix, the whole swarm knows where it is. Our navigation doctrines, proprietary models that read the Supermap below, decide how the swarm moves through night, water, snow and cloud.',
     status: 'development',
     statusNote: 'first flight 2027',
   },
