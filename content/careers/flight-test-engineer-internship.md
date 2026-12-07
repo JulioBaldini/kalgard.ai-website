@@ -1,7 +1,7 @@
 ---
 title: Flight Test Engineer - 6-month Internship
 team: Flight Test
-location: Paris, France, and test sites in France
+location: Paris, France
 contract: Internship
 salary_label: Stipend
 salary: €1,000 gross per month + benefits

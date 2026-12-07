@@ -1,7 +1,7 @@
 ---
 title: Forward Deployed Engineer - EEE
 team: Engineering
-location: Paris, France, with regular travel
+location: Paris, France
 contract: Full-time
 salary: €70–90k + 1% BSPCE
 experience: Talent matters more than years. Show us what you have built.
