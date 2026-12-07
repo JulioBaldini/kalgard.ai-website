@@ -52,8 +52,9 @@ function BlockView({ block }: { block: Block }) {
 function Details({ opening }: { opening: Opening }) {
   const rows = [
     ['Contract type', opening.contract],
-    ['Salary', opening.salary],
+    [opening.salaryLabel, opening.salary],
     ['Experience', opening.experience],
+    ['Start date', opening.startDate],
     ['Education', opening.education],
     ['Work time', opening.workTime],
     ['Location', opening.location],

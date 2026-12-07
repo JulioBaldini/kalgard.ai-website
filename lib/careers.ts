@@ -21,6 +21,8 @@ export type Opening = {
   location: string
   contract: string
   salary: string
+  salaryLabel: string
+  startDate: string
   experience: string
   education: string
   workTime: string
@@ -125,6 +127,8 @@ export function getOpenings(): Opening[] {
         location: meta.location ?? '',
         contract: meta.contract ?? '',
         salary: meta.salary ?? '',
+        salaryLabel: meta.salary_label || 'Salary',
+        startDate: meta.start_date ?? '',
         experience: meta.experience ?? '',
         education: meta.education ?? '',
         workTime: meta.work_time ?? '',

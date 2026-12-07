@@ -7,6 +7,10 @@ location: Paris, France
 contract: Full-time
 # Shown in the "Position details" panel. Keep each to one short line.
 salary: €XXk–XXk
+# optional — label of the salary row, e.g. Stipend for an internship
+salary_label: Salary
+# optional — omit to hide the row
+start_date: 4 January 2027
 experience: X–X years
 education: Engineering school / MSc / PhD
 work_time: Full-time
