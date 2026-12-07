@@ -31,8 +31,8 @@ export const PRODUCTS: Product[] = [
     id: 'supermaps',
     label: 'Terrain',
     name: 'Terrain mapping.',
-    claim: 'Know the ground before you fly it.',
-    body: 'AI-built terrain models for mission preparation and autonomous flight. See the terrain, and what has changed since.',
+    claim: 'Know the ground.',
+    body: 'Terrain intelligence, for the aircraft and for the people who fly it.',
     status: 'development',
   },
   {
