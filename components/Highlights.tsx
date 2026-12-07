@@ -3,8 +3,8 @@ import Section, { TONES } from './Section'
 // Three figures already published in Results, set large.
 const HIGHLIGHTS = [
   { value: 'Under 3 m', line: 'Median position error in cruise, computed on board' },
-  { value: '266 g', line: 'As a module. Or software only, on your own hardware.' },
-  { value: 'From 10 m', line: 'Holds position from treetop height' },
+  { value: '266 g', line: 'As a module, or as software on your own hardware.' },
+  { value: 'From 10 m', line: 'Holds its position at treetop height' },
 ]
 
 export default function Highlights() {

@@ -24,7 +24,7 @@ export const PRODUCTS: Product[] = [
     label: 'Position',
     name: 'MerlinSight.',
     claim: 'Know where you are without GNSS.',
-    body: 'A position for the autopilot, computed on board. Passive. Ships as a 266\u00a0g module, or as software on your own hardware.',
+    body: 'Gives the autopilot a position, computed on board. Passive: it emits no signal. Available as a 266\u00a0g module, or as software on your own hardware.',
     status: 'flying',
   },
   {
@@ -40,7 +40,7 @@ export const PRODUCTS: Product[] = [
     label: 'Collective',
     name: 'Swarm.',
     claim: 'Many aircraft, flying as one.',
-    body: 'Flight behaviours that move a group.',
+    body: 'Flight behaviours for groups of aircraft.',
     status: 'development',
     statusNote: 'first flight 2027',
   },

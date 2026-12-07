@@ -78,8 +78,8 @@ export default function FieldResults() {
 
           <div className="mt-12 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
             <p className="max-w-xl font-sans text-base font-light leading-relaxed text-ink/70">
-              Measured in real flight against the aircraft&rsquo;s own GPS. Flight by
-              flight detail, trajectories and raw data are shared privately with
+              Measured in real flights against the aircraft&rsquo;s own GPS. Flight-by-flight
+              details, trajectories and raw data are shared privately with
               qualified partners.
             </p>
             <a href="#contact" className={`shrink-0 ${BUTTON_PRIMARY}`}>
@@ -89,7 +89,7 @@ export default function FieldResults() {
         </>
       }
     >
-      <Lead strong="Proven in the air, in the conditions that matter." />
+      <Lead strong="Proven in flight, in real conditions." />
     </Section>
   )
 }

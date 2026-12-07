@@ -2,12 +2,12 @@ import Section, { Lead, TONES } from './Section'
 
 const PRINCIPLES = [
   {
-    title: 'Fits your stack',
-    body: 'Integrates with the autopilots, sensors and C2 you already use.',
+    title: 'Fits your system',
+    body: 'Works with the autopilots, sensors and C2 you already use.',
   },
   {
     title: 'Module or software',
-    body: 'MerlinSight ships as hardware, or runs on the compute already in your aircraft.',
+    body: 'MerlinSight comes as a hardware module, or runs on the computer already in your aircraft.',
   },
   {
     title: 'Standard outputs',
@@ -15,7 +15,7 @@ const PRINCIPLES = [
   },
   {
     title: 'Neutral',
-    body: 'No drones of our own. We never compete with integrators.',
+    body: 'We have no drones of our own, so we never compete with integrators.',
   },
 ]
 
@@ -28,8 +28,8 @@ export default function Open() {
         soft="We make the ones you already fly go further."
       />
       <p className={`mt-6 max-w-2xl font-sans text-lg font-light leading-relaxed ${t.muted}`}>
-        Kalgard builds no airframes, radios or mission software. Our layer sits on top of the
-        ones you already use.
+        Kalgard does not build airframes, radios or mission software. Our software works with
+        the ones you already use.
       </p>
 
       <dl className="mt-12 grid gap-8 md:grid-cols-2 md:gap-x-12">

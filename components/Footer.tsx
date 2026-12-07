@@ -57,7 +57,7 @@ export default function Footer() {
             className="h-6 w-auto self-start invert"
           />
           <div className="font-sans text-xs font-light text-ink/55">
-            <p>Paris, France · INRIA-incubated · © 2026 Kalgard. All rights reserved.</p>
+            <p>Paris, France · Incubated by Inria · © 2026 Kalgard. All rights reserved.</p>
           </div>
         </div>
       </div>

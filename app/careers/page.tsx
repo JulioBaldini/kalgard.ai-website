@@ -33,13 +33,12 @@ export default function CareersPage() {
           <CareersBoard openings={getBoardOpenings()} />
 
           <p className="mt-14 max-w-xl font-sans text-base font-light leading-relaxed text-ink/70">
-            Nothing that fits? We read every message. Tell us what you would
-            build at{' '}
+            No role that fits? We read every message. Write to us at{' '}
             <a
-              href="mailto:contact@kalgardsystems.com"
+              href="mailto:contact@kalgard.ai"
               className="text-ink underline decoration-marker underline-offset-4 transition-colors hover:text-marker"
             >
-              contact@kalgardsystems.com
+              contact@kalgard.ai
             </a>
             .
           </p>

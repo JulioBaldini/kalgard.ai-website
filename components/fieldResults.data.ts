@@ -27,7 +27,7 @@ export const FOOTAGE: Clip[] = [
   {
     src: '/videos/field/field-03.mp4',
     poster: '/videos/field/field-03.jpg',
-    caption: 'Mountain relief · strong wind',
+    caption: 'Mountain terrain · strong wind',
     alt: 'Onboard footage over rocky mountain terrain and a winding road',
   },
   {
@@ -57,13 +57,13 @@ export const ENVELOPE: Spec[] = [
     id: 'height',
     label: 'Height',
     value: 'From 10 m',
-    body: 'Holds its position from under 10 m above the ground.',
+    body: 'Holds its position less than 10 m above the ground.',
   },
   {
     id: 'agility',
     label: 'Agility',
     value: 'Hard manoeuvres',
-    body: 'Tight turns and steep banks, position held.',
+    body: 'Keeps its position through tight turns and steep banks.',
   },
   {
     id: 'weather',
@@ -75,6 +75,6 @@ export const ENVELOPE: Spec[] = [
     id: 'continuity',
     label: 'Continuity',
     value: 'Land, take off again',
-    body: 'Position held through landing and re-take-off, without starting over.',
+    body: 'Keeps its position through a landing and the next take-off, without restarting.',
   },
 ]

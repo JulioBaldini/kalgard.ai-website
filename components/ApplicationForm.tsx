@@ -101,13 +101,13 @@ export default function ApplicationForm({ openingId }: { openingId: string }) {
       </label>
 
       <label className="flex flex-col gap-2">
-        <span className={LABEL_CLASSES}>Why you, why now *</span>
+        <span className={LABEL_CLASSES}>Why do you want to join? *</span>
         <textarea
           name="message"
           required
           maxLength={5000}
           rows={6}
-          placeholder="A short note — and whatever shows your work best."
+          placeholder="A short note, and links to your best work."
           className={FIELD_CLASSES}
         />
       </label>
