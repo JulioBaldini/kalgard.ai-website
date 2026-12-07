@@ -10,7 +10,7 @@ const siteDescription =
 export const metadata: Metadata = {
   title: siteTitle,
   description: siteDescription,
-  keywords: 'Kalgard, aerial autonomy, drone autonomy, MerlinSight, Supermaps, Swarm, INRIA, UAV navigation, GPS-denied navigation, GNSS-degraded navigation, resilient navigation',
+  keywords: 'Kalgard, aerial autonomy, drone autonomy, MerlinSight, terrain mapping, Swarm, INRIA, UAV navigation, GPS-denied navigation, GNSS-degraded navigation, resilient navigation',
   authors: [{ name: 'Kalgard' }],
   creator: 'Kalgard',
   publisher: 'Kalgard',

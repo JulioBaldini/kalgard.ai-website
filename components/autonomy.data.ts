@@ -30,7 +30,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'supermaps',
     label: 'Terrain',
-    name: 'Supermaps.',
+    name: 'Terrain mapping.',
     claim: 'Know the ground before you fly it.',
     body: 'AI-built terrain models for mission preparation and autonomous flight. See the terrain, and what has changed since.',
     status: 'development',
